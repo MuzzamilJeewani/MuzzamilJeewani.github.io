@@ -2,135 +2,157 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Muzzamil Jeewani - Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muzzamil Jeewani | Portfolio</title>
+  <meta name="description" content="Portfolio of Muzzamil Jeewani, student at Effat University.">
+  <meta name="theme-color" content="#0e0e10">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-  <nav class="navbar">
-    <div class="nav-content">
-      <a href="#home" class="logo">Muzzamil Jeewani</a>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+
+  <header class="navbar" id="navbar">
+    <a class="brand" href="#home">Muzzamil Jeewani</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About me</a>
+      <a href="#skills">My skills</a>
+      <a href="#projects">My projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="hero-hello">Hi, I'm</p>
+        <h1>Muzzamil Jeewani</h1>
+        <p class="hero-sub">Student developer building software, databases, and small AI projects. I also edit video.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">See my projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <!-- Rectangular placeholder: drop your photo at images/profile.jpg -->
+      <div class="pfp" role="img" aria-label="Profile photo of Muzzamil Jeewani">
+        <img src="images/profile.jpg" alt="Muzzamil Jeewani" onerror="this.remove()">
+        <span class="pfp-label">Your photo here</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2>About me</h2>
+      <div class="about-grid">
+
+        <!-- LEFT: replace this text with the paragraphs from your current About section -->
+        <div class="about-text">
+          <p>I'm Muzzamil Jeewani, a university student who enjoys turning ideas into working software. I like solving problems, whether that's designing a database, writing a game, or building an AI that sorts things out.</p>
+          <p>Outside of coding, I edit videos and enjoy learning new tools. I'm always looking for projects that push me to learn something new.</p>
+        </div>
+
+        <!-- RIGHT: two rounded boxes -->
+        <div class="about-cards">
+          <article class="edu-card">
+            <div class="edu-info">
+              <h3>PISJES</h3>
+              <p>School I graduated from</p>
+            </div>
+            <div class="edu-photo">
+              <img src="images/pisjes.jpg" alt="PISJES school building" onerror="this.remove()">
+              <span class="edu-photo-label">PISJES photo</span>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-info">
+              <h3>Effat University</h3>
+              <p>University I'm studying at</p>
+            </div>
+            <div class="edu-photo">
+              <img src="images/effat.jpg" alt="Effat University campus" onerror="this.remove()">
+              <span class="edu-photo-label">Effat University photo</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <h2>My skills</h2>
+      <ul class="skills">
+        <li>Python</li>
+        <li>C++</li>
+        <li>Java</li>
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript</li>
+        <li>SQL &amp; Databases</li>
+        <li>Git &amp; GitHub</li>
+        <li>Video Editing</li>
       </ul>
-    </div>
-  </nav>
+    </section>
 
-  <section id="home" class="hero">
-    <div class="hero-content">
-      <h1>Hi, I'm <span class="highlight">Muzzamil Jeewani</span></h1>
-      <p class="tagline">Computer Science Student | Aspiring Developer</p>
-      <p class="intro">Welcome to my portfolio! I'm passionate about technology, software development, and creating practical solutions.</p>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn btn-primary">View My Work</a>
-        <a href="#contact" class="btn btn-secondary">Contact Me</a>
-      </div>
-    </div>
-    <div class="hero-image">
-      <div class="profile-placeholder"><i class="fas fa-user"></i></div>
-    </div>
-  </section>
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <h2>My projects</h2>
+      <div class="project-grid">
 
-  <section id="about" class="about">
-    <h2 class="section-title">About Me</h2>
-    <div class="about-content">
-      <div class="about-text">
-        <p>Hello! I'm a Computer Science student at <strong>Effat University</strong>. I'm currently developing my skills in programming, databases, web development, and software engineering.</p>
-        <p>I enjoy learning how technology can be used to solve real-world problems and building projects that turn ideas into useful applications.</p>
-      </div>
-      <div class="about-info">
-        <div class="info-item"><i class="fas fa-graduation-cap"></i><span>BSc Computer Science</span></div>
-        <div class="info-item"><i class="fas fa-location-dot"></i><span>Saudi Arabia</span></div>
-      </div>
-    </div>
-  </section>
+        <article class="project">
+          <h3>C++ Banking System</h3>
+          <p>A banking system written in C++ that manages accounts and everyday banking operations.</p>
+          <ul class="tags"><li>C++</li></ul>
+          <a class="project-link" href="https://github.com/MuzzamilJeewani/CplusplusBankingSystem" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
 
-  <section id="skills" class="skills">
-    <h2 class="section-title">My Skills</h2>
-    <div class="skills-container">
-      <div class="skill-category">
-        <h3><i class="fas fa-code"></i> Programming</h3>
-        <div class="skill-tags">
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">Java</span>
-          <span class="skill-tag">C++</span>
-          <span class="skill-tag">JavaScript</span>
-          <span class="skill-tag">SQL</span>
-        </div>
-      </div>
-      <div class="skill-category">
-        <h3><i class="fas fa-laptop-code"></i> Web Development</h3>
-        <div class="skill-tags">
-          <span class="skill-tag">HTML</span>
-          <span class="skill-tag">CSS</span>
-          <span class="skill-tag">PHP</span>
-          <span class="skill-tag">MySQL</span>
-        </div>
-      </div>
-      <div class="skill-category">
-        <h3><i class="fas fa-screwdriver-wrench"></i> Tools</h3>
-        <div class="skill-tags">
-          <span class="skill-tag">VS Code</span>
-          <span class="skill-tag">Git</span>
-          <span class="skill-tag">GitHub</span>
-          <span class="skill-tag">XAMPP</span>
-        </div>
-      </div>
-    </div>
-  </section>
+        <article class="project">
+          <h3>Zoo Database</h3>
+          <p>A database design for a zoo, organizing animals, and the information needed to manage them.</p>
+          <ul class="tags"><li>Database</li></ul>
+          <a class="project-link" href="https://github.com/MuzzamilJeewani/ZooDatabase" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
 
-  <section id="projects" class="projects">
-    <h2 class="section-title">My Projects</h2>
-    <div class="projects-grid">
-      <div class="project-card">
-        <div class="project-icon"><i class="fas fa-bowling-ball"></i></div>
-        <div class="project-info">
-          <h3>Bowling Booking System</h3>
-          <p>A web-based system for registering users, booking bowling lanes, viewing bookings, and managing reservations.</p>
-          <div class="project-tech"><span>PHP</span><span>MySQL</span><span>HTML/CSS</span></div>
-        </div>
-      </div>
+        <article class="project">
+          <h3>Python Tic Tac Toe</h3>
+          <p>The classic Tic Tac Toe game, built in Python.</p>
+          <ul class="tags"><li>Python</li></ul>
+          <a class="project-link" href="https://github.com/MuzzamilJeewani/PythonTicTacToe" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
 
-      <div class="project-card">
-        <div class="project-icon"><i class="fas fa-university"></i></div>
-        <div class="project-info">
-          <h3>Java ATM Management System</h3>
-          <p>A Java application supporting users, accounts, deposits, withdrawals, transfers, transaction history, and login security.</p>
-          <div class="project-tech"><span>Java</span><span>OOP</span><span>File Handling</span></div>
-        </div>
-      </div>
+        <article class="project">
+          <h3>CrateSort</h3>
+          <p>An AI project that applies water sort game rules to organize crates on warehouse shelves, using search techniques from an intelligent agents lab.</p>
+          <ul class="tags"><li>Python</li><li>AI search</li></ul>
+          <a class="project-link" href="https://github.com/MuzzamilJeewani/CrateSort_project" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
 
-      <div class="project-card">
-        <div class="project-icon"><i class="fas fa-droplet"></i></div>
-        <div class="project-info">
-          <h3>Water Conservation App</h3>
-          <p>An AI-based idea for helping farmers make irrigation decisions using crop information and weather data.</p>
-          <div class="project-tech"><span>AI</span><span>Python</span><span>Weather API</span></div>
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contact" class="contact">
-    <h2 class="section-title">Get In Touch</h2>
-    <div class="contact-content">
-      <p>I'm always interested in learning, collaborating, and working on new technology projects.</p>
-      <div class="contact-methods">
-        <a href="mailto:2006muzzamiljeewani@gmail.com" class="contact-item"><i class="fas fa-envelope"></i><span>2006muzzamiljeewani@gmail.com</span></a>
-        <a href="https://github.com/MuzzamilJeewani" class="contact-item"><i class="fab fa-github"></i><span>GitHub</span></a>
-        <a href="https://linkedin.com/in/muzzamil-jeewani-623706335/?isSelfProfile=true" class="contact-item"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p class="contact-lead">Want to work together or just say hi? Reach me here.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/muzzamil-jeewani-623706335/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/MuzzamilJeewani" target="_blank" rel="noopener">GitHub</a>
+        <!-- Replace with your real email, then remove this comment -->
+        <a class="btn btn-ghost" href="mailto:your.email@example.com">Email me</a>
       </div>
-    </div>
-  </section>
+    </section>
+
+  </main>
 
   <footer class="footer">
-    <p>&copy; 2026 Muzzamil Jeewani. All rights reserved.</p>
+    <p>&copy; <span id="year">2026</span> Muzzamil Jeewani</p>
   </footer>
 
   <script src="js/script.js"></script>
